@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apexcify Technologies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">⚡ Apexcify</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="themeToggle" class="theme-btn">🌙</button>
+        </nav>
+    </header>
+
+    <section id="home" class="hero reveal reveal-zoom">
+        <h1>Innovating Tomorrow with <span>Apexcify Technologies</span></h1>
+        <p>We build scalable, modern, and user-friendly solutions.</p>
+        <button class="btn">Explore More</button>
+    </section>
+
+
+    <section id="services" class="reveal reveal-up">
+        <h2>✨ Our Services</h2>
+        <div class="services-container">
+            <div class="service-card reveal reveal-left">💻 <h3>Web Development</h3>
+            </div>
+            <div class="service-card reveal reveal-up">📱 <h3>Mobile Applications</h3>
+            </div>
+            <div class="service-card reveal reveal-right">🎨 <h3>UI/UX Design</h3>
+            </div>
+            <div class="service-card reveal reveal-up">☁️ <h3>Cloud Solutions</h3>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="portfolio" class="reveal reveal-up">
+        <h2>🚀 Portfolio</h2>
+        <div class="filter-btns">
+            <button data-filter="all">All</button>
+            <button data-filter="web">Web</button>
+            <button data-filter="app">App</button>
+            <button data-filter="design">Design</button>
+        </div>
+        <div class="portfolio-gallery">
+            <img src="https://media.licdn.com/dms/image/v2/D4D12AQFi-Hsvo_4A3A/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1711893221217?e=2147483647&v=beta&t=mqPaO6ZTO3RMDvxJUg7AQ-h2xZT7iLn5_I6Kzv4gKOg"
+                data-category="web">
+            <img src="https://g.foolcdn.com/editorial/images/809572/team-of-software-engineers-looking-at-a-computer.jpg"
+                data-category="app">
+            <img src="https://static.vecteezy.com/system/resources/previews/050/088/413/non_2x/portrait-of-cheerful-team-of-admins-using-artificial-intelligence-computing-simulating-human-brain-smiling-colleagues-working-with-ai-machine-learning-algorithms-camera-b-photo.jpg"
+                data-category="design">
+        </div>
+    </section>
+
+
+    <section id="contact" class="reveal reveal-left">
+        <h2>📩 Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Message..." required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+
+    <footer>
+        <p>© 2025 Apexcify Technologies. All rights reserved.</p>
+    </footer>
+
+    
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times; </span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div id="caption"></div>
+        <button id="nextBtn">Next ⏭</button>prevBtn
+        <button id="prevBtn">⏮ Prev</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
